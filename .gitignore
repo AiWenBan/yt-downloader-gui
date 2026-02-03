@@ -1,0 +1,23 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# PyInstaller 打包生成的文件 (不需要上传)
+build/
+dist/
+*.spec
+
+# 二进制文件 (不需要上传)
+*.exe
+*.zip
+ffmpeg.exe
+yt-dlp.exe
+
+# IDE 配置
+.vscode/
+.idea/
+*.json
+!design_tokens.json
+
+# 个人配置
+.yt_downloader_config.json

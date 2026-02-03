@@ -1,0 +1,56 @@
+{
+  "spacing": {
+    "4": 4,
+    "8": 8,
+    "16": 16,
+    "24": 24,
+    "32": 32,
+    "40": 40
+  },
+  "radius": {
+    "sm": 8,
+    "md": 10,
+    "lg": 12,
+    "xl": 20
+  },
+  "typography": {
+    "fontFamily": "Microsoft YaHei UI, Microsoft YaHei, Segoe UI, Inter, system-ui, sans-serif",
+    "h1": 20,
+    "h2": 14,
+    "body": 11,
+    "label": 11,
+    "caption": 9,
+    "mono": 9,
+    "lineHeightRatio": 1.5
+  },
+  "sizes": {
+    "controlHeight": 44,
+    "controlHeightLg": 50,
+    "cardMaxWidth": 900
+  },
+  "elevation": {
+    "shadowBlur": 28,
+    "shadowY": 8,
+    "shadowColor": "rgba(0,0,0,0.15)"
+  },
+  "colors": {
+    "background": "#F7F5F3",
+    "surface": "#FFFFFF",
+    "textPrimary": "#1F2937",
+    "textMuted": "#6B7280",
+    "border": "#E5E7EB",
+    "accent": "#DA7756",
+    "accentHover": "#C86545",
+    "accentPressed": "#B05538",
+    "successBg": "#E6F4EA",
+    "successText": "#1E8E3E",
+    "warnBg": "#FEF7E0",
+    "warnText": "#F59E0B",
+    "errorBg": "#FCE8E6",
+    "errorText": "#D93025"
+  },
+  "accessibility": {
+    "minTouchTarget": 44,
+    "contrastTarget": "WCAG 2.1 AA"
+  }
+}
